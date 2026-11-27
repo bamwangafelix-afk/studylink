@@ -912,3 +912,6 @@ body.dark .bbl.o .vavph.music{color:#fff;background:rgba(255,255,255,.14);}
 .msgs-tab{position:relative;flex:1;display:flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:999px;padding:9px 10px;background:transparent;color:var(--sub);font-weight:700;font-size:14px;cursor:pointer;}
 .msgs-tab.on{background:var(--btnB);color:#fff;}
 .msgs-tab-badge{position:static!important;margin:0!important;}
+
+/* --- v257: "Pro" badge next to the app name --- */
+.hdr-brand .hdr-wordmark .hdr-pro{display:inline-block;margin-left:7px;padding:.14em .55em .16em;border-radius:999px;background:#1fc7b6;color:#05243f;font-size:.42em;font-weight:800;letter-spacing:.6px;text-transform:uppercase;vertical-align:.55em;line-height:1.1;}
