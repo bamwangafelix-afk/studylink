@@ -924,3 +924,20 @@ body.dark .bbl.o .vavph.music{color:#fff;background:rgba(255,255,255,.14);}
 .auth-from-logo{display:block;height:16px;width:auto;}
 #auth.auth-compact .auth-from{display:none;}
 @media (max-height:560px){.auth-from{display:none;}}
+
+/* --- v259: opening (splash) page: logo in the middle, "from KAVRENOQ" at the bottom --- */
+#splash{position:fixed;inset:0;z-index:100000;display:flex;flex-direction:column;align-items:center;justify-content:center;background-color:#04163f;background-image:radial-gradient(circle at 84% 5%,rgba(40,100,210,.26) 0,rgba(40,100,210,.26) 150px,transparent 151px),radial-gradient(circle at 6% 97%,rgba(25,150,170,.22) 0,rgba(25,150,170,.22) 210px,transparent 211px),linear-gradient(160deg,#03123a 0%,#06285a 55%,#0a3a6a 100%);background-repeat:no-repeat;background-size:cover;background-position:center;transition:opacity .45s ease;}
+#splash.splash-out{opacity:0;pointer-events:none;}
+.splash-center{display:flex;flex-direction:column;align-items:center;animation:splashIn .7s ease both;}
+.splash-logo{display:block;width:128px;height:128px;border-radius:22%;background:#fff;box-shadow:0 10px 32px rgba(0,0,0,.4);overflow:hidden;}
+.splash-logo svg{display:block;width:100%;height:100%;}
+.splash-word{margin-top:18px;font-size:34px;font-weight:800;color:#fff;letter-spacing:.3px;line-height:1;display:flex;align-items:center;gap:8px;}
+.splash-pro{display:inline-block;padding:3px 9px 4px;border-radius:999px;background:#1fc7b6;color:#05243f;font-size:13px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;line-height:1.1;}
+.splash-from{position:absolute;left:0;right:0;bottom:0;}
+@keyframes splashIn{from{opacity:0;transform:scale(.92);}to{opacity:1;transform:scale(1);}}
+
+/* --- v260: opening page in pure black, smaller logo --- */
+#splash{background:#000;}
+.splash-logo{width:96px;height:96px;}
+.splash-word{font-size:26px;margin-top:14px;}
+.splash-pro{font-size:11px;padding:3px 8px 4px;}

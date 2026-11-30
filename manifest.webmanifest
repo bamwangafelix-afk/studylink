@@ -8,9 +8,12 @@
   "start_url": "./?source=pwa-84",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "portrait",
-  "background_color": "#E5EEF9",
+  "background_color": "#000000",
   "theme_color": "#021841",
   "prefer_related_applications": false,
   "icons": [
@@ -21,7 +24,7 @@
       "purpose": "any"
     },
     {
-      "src": "icons/studylink-512.png?v=studylink-pwa-255",
+      "src": "icons/splash-512.png?v=studylink-pwa-260",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
