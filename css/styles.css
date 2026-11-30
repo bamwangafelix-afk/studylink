@@ -915,3 +915,12 @@ body.dark .bbl.o .vavph.music{color:#fff;background:rgba(255,255,255,.14);}
 
 /* --- v257: "Pro" badge next to the app name --- */
 .hdr-brand .hdr-wordmark .hdr-pro{display:inline-block;margin-left:7px;padding:.14em .55em .16em;border-radius:999px;background:#1fc7b6;color:#05243f;font-size:.42em;font-weight:800;letter-spacing:.6px;text-transform:uppercase;vertical-align:.55em;line-height:1.1;}
+
+/* --- v258: vector app logo on the login screen + small "from KAVRENOQ" footer --- */
+.auth-logo{background:#fff;overflow:hidden;}
+.auth-logo svg{display:block;width:100%;height:100%;}
+.auth-from{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:4px;padding:14px 0 calc(10px + env(safe-area-inset-bottom,0px));}
+.auth-from-lbl{font-size:10px;letter-spacing:.8px;color:rgba(255,255,255,.55);line-height:1;}
+.auth-from-logo{display:block;height:16px;width:auto;}
+#auth.auth-compact .auth-from{display:none;}
+@media (max-height:560px){.auth-from{display:none;}}
