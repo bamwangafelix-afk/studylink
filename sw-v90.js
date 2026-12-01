@@ -1,5 +1,5 @@
-const CACHE='studylink-shell-v256';
-const SHELL=['./','./index.html','./css/styles.css?v=studylink-pwa-256','./js/app-v26.js?v=studylink-pwa-256','./manifest.webmanifest?v=studylink-pwa-256','./icons/studylink-192.png?v=studylink-pwa-256','./icons/studylink-512.png?v=studylink-pwa-256','./icons/studylink-login-full-logo.png?v=studylink-pwa-256','./icons/person-available.svg?v=studylink-pwa-256'];
+const CACHE='studylink-shell-v261';
+const SHELL=['./','./index.html','./css/styles.css?v=studylink-pwa-261','./js/app-v26.js?v=studylink-pwa-261','./manifest.webmanifest?v=studylink-pwa-261','./icons/studylink-192.png?v=studylink-pwa-261','./icons/studylink-512.png?v=studylink-pwa-261','./icons/studylink-login-full-logo.png?v=studylink-pwa-261','./icons/person-available.svg?v=studylink-pwa-261'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));});
 self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')event.waitUntil(self.skipWaiting());});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));});
